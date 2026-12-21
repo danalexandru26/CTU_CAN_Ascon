@@ -48,6 +48,7 @@
     <Option Name="ActiveSimSet" Val="sim_1"/>
     <Option Name="DefaultLib" Val="xil_defaultlib"/>
     <Option Name="ProjectType" Val="Default"/>
+    <Option Name="IPRepoPath" Val="$PPRDIR/../ip_repo/secModule_AXI_1_0"/>
     <Option Name="IPRepoPath" Val="$PPRDIR/../../../../../CTU-CAN-FD/src"/>
     <Option Name="IPOutputRepo" Val="$PCACHEDIR/ip"/>
     <Option Name="IPDefaultOutputPath" Val="$PGENDIR/sources_1"/>
@@ -68,13 +69,13 @@
     <Option Name="WTVcsLaunchSim" Val="0"/>
     <Option Name="WTRivieraLaunchSim" Val="0"/>
     <Option Name="WTActivehdlLaunchSim" Val="0"/>
-    <Option Name="WTXSimExportSim" Val="6"/>
-    <Option Name="WTModelSimExportSim" Val="6"/>
-    <Option Name="WTQuestaExportSim" Val="85"/>
+    <Option Name="WTXSimExportSim" Val="7"/>
+    <Option Name="WTModelSimExportSim" Val="7"/>
+    <Option Name="WTQuestaExportSim" Val="86"/>
     <Option Name="WTIesExportSim" Val="0"/>
     <Option Name="WTVcsExportSim" Val="0"/>
-    <Option Name="WTRivieraExportSim" Val="6"/>
-    <Option Name="WTActivehdlExportSim" Val="6"/>
+    <Option Name="WTRivieraExportSim" Val="7"/>
+    <Option Name="WTActivehdlExportSim" Val="7"/>
     <Option Name="GenerateIPUpgradeLog" Val="TRUE"/>
     <Option Name="XSimRadix" Val="hex"/>
     <Option Name="XSimTimeUnit" Val="ns"/>
@@ -149,670 +150,6 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/address_decoder.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_constants_pkg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_config_pkg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_types_pkg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_fd_register_map.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_fd_frame_format.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/interface/apb_ifc.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_bit_err_detector.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_data_edge_detector.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_sample_mux.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_ssp_generator.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/sig_sync.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dff_arst.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/mux2.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/rst_reg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_trv_delay_meas.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_tx_data_cache.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_cfg_capture.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_counters.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_fsm.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_segment_end_detector.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_segment_meter.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_synchronisation_checker.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_trigger_generator.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/can_registers_pkg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/clk_gate.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/cmn_reg_map_pkg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/control_registers_reg_map.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/rst_sync.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/test_registers_reg_map.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/mr_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_fsm.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_pointers.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dp_inf_ram.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/parity_calculator.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_ram.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dp_inf_ram_be.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_ram.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_fsm.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_even_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_odd_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/tx_arbitrator/txarb_priority_decoder.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/tx_arbitrator/txarb_fsm.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/tx_arbitrator/txarb_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/frame_filters/ff_bit_filter.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/frame_filters/ff_range_filter.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/frame_filters/ff_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/interrupt_manager/im_channel.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/interrupt_manager/im_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dlc_decoder.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_fsm.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_control_counter.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_reintegration_counter.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_retransmitt_counter.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_err_detector.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/shift_reg_preload.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_tx_shift_reg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/shift_reg_byte.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_rx_shift_reg.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_operation_control.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_fsm.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_err_counters.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_rules.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_crc_calc.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_crc_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dff_arst_ce.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_bit_stuffing.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_bit_destuffing.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_bus_traffic_counters.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_trigger_mux.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/ctu_can_fd_top.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/ctu_can_fd_top_apb.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_os.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_os_lock.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_rw.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_rw_lock.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/read_access_signaler.vhd">
-        <FileInfo>
-          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/interface/ahb_ifc.vhd">
         <FileInfo>
           <Attr Name="Library" Val="ctu_can_fd_rtl"/>
@@ -821,17 +158,636 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sources_1/imports/new/Sync_FIFO.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/Sync_FIFO.sv"/>
+          <Attr Name="ImportTime" Val="1797860136"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/new/ascon_core_flat_xim.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/ascon_core_flat_xim.sv"/>
+          <Attr Name="ImportTime" Val="1797860136"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/new/wordSender.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/wordSender.sv"/>
+          <Attr Name="ImportTime" Val="1797860136"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/imports/new/sec.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/sec.sv"/>
+          <Attr Name="ImportTime" Val="1797860136"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/address_decoder.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_constants_pkg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_config_pkg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_types_pkg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_fd_register_map.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/packages/can_fd_frame_format.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/interface/apb_ifc.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_bit_err_detector.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_data_edge_detector.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_sample_mux.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_ssp_generator.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/sig_sync.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dff_arst.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/mux2.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/rst_reg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_trv_delay_meas.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_tx_data_cache.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bus_management/bm_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_cfg_capture.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_counters.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_fsm.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_segment_end_detector.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_segment_meter.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_synchronisation_checker.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_trigger_generator.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/bit_timing_logic/btl_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/can_registers_pkg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/clk_gate.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/cmn_reg_map_pkg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/control_registers_reg_map.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/rst_sync.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/test_registers_reg_map.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/mr_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_fsm.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_pointers.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dp_inf_ram.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/parity_calculator.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_ram.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/rx_buffer/rxb_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dp_inf_ram_be.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_ram.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_fsm.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_even_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/txt_buffer/txtb_odd_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/tx_arbitrator/txarb_priority_decoder.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/tx_arbitrator/txarb_fsm.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/tx_arbitrator/txarb_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/frame_filters/ff_bit_filter.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/frame_filters/ff_range_filter.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/frame_filters/ff_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/interrupt_manager/im_channel.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/interrupt_manager/im_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dlc_decoder.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_fsm.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_control_counter.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_reintegration_counter.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_retransmitt_counter.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_err_detector.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/shift_reg_preload.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_tx_shift_reg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/shift_reg_byte.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_rx_shift_reg.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_pc_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_operation_control.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_fsm.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_err_counters.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_rules.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_fc_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_crc_calc.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_crc_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/common_blocks/dff_arst_ce.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_bit_stuffing.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_bit_destuffing.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_bus_traffic_counters.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_trigger_mux.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/medium_access_control/mac_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/ctu_can_fd_top.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/ctu_can_fd_top_apb.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_os.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_os_lock.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_rw.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/memory_reg_rw_lock.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../../../../../CTU-CAN-FD/src/memory_registers/generated/read_access_signaler.vhd">
+        <FileInfo>
+          <Attr Name="Library" Val="ctu_can_fd_rtl"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/new/ctu_can_fd_top_apb_wrapper.vhd">
         <FileInfo>
           <Attr Name="Library" Val="xil_defaultlib"/>
-          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
       <File Path="$PSRCDIR/sources_1/bd/CAN_Double_Node_System/CAN_Double_Node_System.bd">
         <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
@@ -845,6 +801,9 @@
         <CompFileExtendedInfo CompFileName="CAN_Double_Node_System.bd" FileRelPathName="ip\CAN_Double_Node_System_processing_system7_0_0\CAN_Double_Node_System_processing_system7_0_0.xci">
           <Proxy FileSetName="CAN_Double_Node_System_processing_system7_0_0"/>
         </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="CAN_Double_Node_System.bd" FileRelPathName="ip\CAN_Double_Node_System_secModule_AXI_0_0\CAN_Double_Node_System_secModule_AXI_0_0.xci">
+          <Proxy FileSetName="CAN_Double_Node_System_secModule_AXI_0_0"/>
+        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="CAN_Double_Node_System.bd" FileRelPathName="ip\CAN_Double_Node_System_smartconnect_0_0\CAN_Double_Node_System_smartconnect_0_0.xci">
           <Proxy FileSetName="CAN_Double_Node_System_smartconnect_0_0"/>
         </CompFileExtendedInfo>
@@ -852,51 +811,14 @@
       <File Path="$PGENDIR/sources_1/bd/CAN_Double_Node_System/hdl/CAN_Double_Node_System_wrapper.v">
         <FileInfo>
           <Attr Name="Library" Val="xil_defaultlib"/>
-          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
           <Attr Name="UsedIn" Val="synthesis"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/new/Sync_FIFO.sv">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/Sync_FIFO.sv"/>
-          <Attr Name="ImportTime" Val="1797860136"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/new/ascon_core_flat_xim.sv">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/ascon_core_flat_xim.sv"/>
-          <Attr Name="ImportTime" Val="1797860136"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/new/wordSender.sv">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/wordSender.sv"/>
-          <Attr Name="ImportTime" Val="1797860136"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/imports/new/sec.sv">
-        <FileInfo>
-          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../Sequential-Word-Scheduler/WordSender.srcs/sources_1/new/sec.sv"/>
-          <Attr Name="ImportTime" Val="1797860136"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
-        <Option Name="TopModule" Val="sec"/>
+        <Option Name="TopModule" Val="CAN_Double_Node_System_wrapper"/>
       </Config>
     </FileSet>
     <FileSet Name="constrs_1" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
@@ -972,6 +894,12 @@
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
+    <FileSet Name="CAN_Double_Node_System_secModule_AXI_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/CAN_Double_Node_System_secModule_AXI_0_0" RelGenDir="$PGENDIR/CAN_Double_Node_System_secModule_AXI_0_0">
+      <Config>
+        <Option Name="TopModule" Val="CAN_Double_Node_System_secModule_AXI_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
     <FileSet Name="CAN_Double_Node_System_smartconnect_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/CAN_Double_Node_System_smartconnect_0_0" RelGenDir="$PGENDIR/CAN_Double_Node_System_smartconnect_0_0">
       <Config>
         <Option Name="TopModule" Val="CAN_Double_Node_System_smartconnect_0_0"/>
@@ -1038,6 +966,18 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
+    <Run Id="CAN_Double_Node_System_secModule_AXI_0_0_synth_1" Type="Ft3:Synth" SrcSet="CAN_Double_Node_System_secModule_AXI_0_0" Part="xc7z020clg400-1" ConstrsSet="CAN_Double_Node_System_secModule_AXI_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/CAN_Double_Node_System_secModule_AXI_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_secModule_AXI_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_secModule_AXI_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
+          <Desc>Vivado Synthesis Defaults</Desc>
+        </StratHandle>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
     <Run Id="CAN_Double_Node_System_smartconnect_0_0_synth_1" Type="Ft3:Synth" SrcSet="CAN_Double_Node_System_smartconnect_0_0" Part="xc7z020clg400-1" ConstrsSet="CAN_Double_Node_System_smartconnect_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/CAN_Double_Node_System_smartconnect_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_smartconnect_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_smartconnect_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
@@ -1050,7 +990,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="constrs_1" Description="Similar to Peformance_Explore, but enables the physical optimization step (phys_opt_design) with the Explore directive after routing." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" LaunchOptions="-jobs 32 " AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1" ParallelReportGen="true">
+    <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="constrs_1" Description="Similar to Peformance_Explore, but enables the physical optimization step (phys_opt_design) with the Explore directive after routing." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/impl_1" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" LaunchOptions="-jobs 32 " AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Performance_ExplorePostRoutePhysOpt" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
@@ -1074,6 +1014,7 @@
         </Step>
         <Step Id="write_bitstream"/>
       </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
       <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
@@ -1115,6 +1056,25 @@
     <Run Id="CAN_Double_Node_System_ctu_can_fd_top_apb_w_0_1_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="CAN_Double_Node_System_ctu_can_fd_top_apb_w_0_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="CAN_Double_Node_System_ctu_can_fd_top_apb_w_0_1_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_ctu_can_fd_top_apb_w_0_1_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_ctu_can_fd_top_apb_w_0_1_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="CAN_Double_Node_System_secModule_AXI_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="CAN_Double_Node_System_secModule_AXI_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="CAN_Double_Node_System_secModule_AXI_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_secModule_AXI_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/CAN_Double_Node_System_secModule_AXI_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
+          <Desc>Default settings for Implementation.</Desc>
+        </StratHandle>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>

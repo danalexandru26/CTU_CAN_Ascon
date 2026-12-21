@@ -21,7 +21,8 @@
       "c_timestamp": "",
       "ctu_can_fd_top_apb_w_1": "",
       "axi_apb_bridge_1": "",
-      "CAN_LOGIC_AND_BUS": ""
+      "CAN_LOGIC_AND_BUS": "",
+      "secModule_AXI_0": ""
     },
     "interface_ports": {
       "DDR": {
@@ -2246,7 +2247,7 @@
         "has_run_ip_tcl": "true",
         "parameters": {
           "NUM_MI": {
-            "value": "2"
+            "value": "3"
           },
           "NUM_SI": {
             "value": "1"
@@ -2267,11 +2268,12 @@
             },
             "bridges": [
               "M00_AXI",
-              "M01_AXI"
+              "M01_AXI",
+              "M02_AXI"
             ],
             "bd_attributes": {
               "BRIDGES": {
-                "value": "M00_AXI:M01_AXI",
+                "value": "M00_AXI:M01_AXI:M02_AXI",
                 "value_src": "auto"
               },
               "TYPE": {
@@ -2312,6 +2314,37 @@
             }
           },
           "M01_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "parameters": {
+              "NUM_READ_OUTSTANDING": {
+                "value": "8"
+              },
+              "NUM_READ_THREADS": {
+                "value": "1"
+              },
+              "NUM_WRITE_OUTSTANDING": {
+                "value": "8"
+              },
+              "NUM_WRITE_THREADS": {
+                "value": "1"
+              },
+              "RUSER_BITS_PER_BYTE": {
+                "value": "0"
+              },
+              "WUSER_BITS_PER_BYTE": {
+                "value": "0"
+              }
+            },
+            "bd_attributes": {
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            }
+          },
+          "M02_AXI": {
             "mode": "Master",
             "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
             "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
@@ -2578,6 +2611,14 @@
             "value": "1"
           }
         }
+      },
+      "secModule_AXI_0": {
+        "vlnv": "xilinx.com:user:secModule_AXI:1.0",
+        "ip_revision": "2",
+        "xci_name": "CAN_Double_Node_System_secModule_AXI_0_0",
+        "xci_path": "ip\\CAN_Double_Node_System_secModule_AXI_0_0\\CAN_Double_Node_System_secModule_AXI_0_0.xci",
+        "inst_hier_path": "secModule_AXI_0",
+        "has_run_ip_tcl": "true"
       }
     },
     "interface_nets": {
@@ -2622,6 +2663,12 @@
           "axi_apb_bridge_1/AXI4_LITE",
           "smartconnect_0/M01_AXI"
         ]
+      },
+      "smartconnect_0_M02_AXI": {
+        "interface_ports": [
+          "secModule_AXI_0/S00_AXI",
+          "smartconnect_0/M02_AXI"
+        ]
       }
     },
     "nets": {
@@ -2662,7 +2709,8 @@
           "ila_tx_network/clk",
           "axi_apb_bridge_1/s_axi_aclk",
           "ctu_can_fd_top_apb_w_0/aclk",
-          "ctu_can_fd_top_apb_w_1/aclk"
+          "ctu_can_fd_top_apb_w_1/aclk",
+          "secModule_AXI_0/s00_axi_aclk"
         ]
       },
       "processing_system7_0_FCLK_RESET0_N": {
@@ -2683,7 +2731,8 @@
           "axi_apb_bridge_0/s_axi_aresetn",
           "axi_apb_bridge_1/s_axi_aresetn",
           "ctu_can_fd_top_apb_w_0/arstn",
-          "ctu_can_fd_top_apb_w_1/arstn"
+          "ctu_can_fd_top_apb_w_1/arstn",
+          "secModule_AXI_0/s00_axi_aresetn"
         ]
       },
       "xlconstant_0_dout": {
@@ -2715,6 +2764,13 @@
                 "address_block": "/ctu_can_fd_top_apb_w_1/s_apb/Reg",
                 "offset": "0x43C10000",
                 "range": "64K"
+              },
+              "SEG_secModule_AXI_0_S00_AXI_reg": {
+                "address_block": "/secModule_AXI_0/S00_AXI/S00_AXI_reg",
+                "offset": "0x43C20000",
+                "range": "64K",
+                "offset_base_param": "C_S00_AXI_BASEADDR",
+                "offset_high_param": "C_S00_AXI_HIGHADDR"
               }
             }
           }
